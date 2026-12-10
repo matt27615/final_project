@@ -1,0 +1,944 @@
+{
+ "snapshot": "NBA slate for Wed Nov 4, 2026 (lines captured the night of Nov 3, 2026)",
+ "note": "Sample data transcribed by the student from sportsbook screens for classroom demonstration only. Spread 'line' is the AWAY team's line (+ means the away team is the underdog). Underdog uses decimal multipliers; FanDuel and DraftKings use American odds.",
+ "games": [
+  {
+   "id": "phi-det",
+   "tip": "6:10 PM",
+   "away": {
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
+   },
+   "home": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 1.5,
+      "away": 1.93,
+      "home": 1.86
+     },
+     "total": {
+      "line": 217.5,
+      "over": 1.86,
+      "under": 1.93
+     },
+     "moneyline": {
+      "away": 2.05,
+      "home": 1.79
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 2.5,
+      "away": -118,
+      "home": -104
+     },
+     "total": {
+      "line": 217.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 106,
+      "home": -124
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 2.5,
+      "away": -114,
+      "home": -106
+     },
+     "total": {
+      "line": 217.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 106,
+      "home": -125
+     }
+    }
+   }
+  },
+  {
+   "id": "atl-was",
+   "tip": "6:10 PM",
+   "away": {
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
+   },
+   "home": {
+    "abbr": "WAS",
+    "name": "Washington Wizards",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": -2.5,
+      "away": 1.9,
+      "home": 1.86
+     },
+     "total": {
+      "line": 232.5,
+      "over": 1.9,
+      "under": 1.9
+     },
+     "moneyline": {
+      "away": 1.7,
+      "home": 2.19
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": -2.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 231.5,
+      "over": -115,
+      "under": -105
+     },
+     "moneyline": {
+      "away": -146,
+      "home": 124
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": -2.5,
+      "away": -104,
+      "home": -117
+     },
+     "total": {
+      "line": 232.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": -142,
+      "home": 120
+     }
+    }
+   }
+  },
+  {
+   "id": "cha-bkn",
+   "tip": "6:40 PM",
+   "away": {
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+   },
+   "home": {
+    "abbr": "BKN",
+    "name": "Brooklyn Nets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": -3.5,
+      "away": 1.9,
+      "home": 1.9
+     },
+     "total": {
+      "line": 214.5,
+      "over": 1.97,
+      "under": 1.83
+     },
+     "moneyline": {
+      "away": 1.62,
+      "home": 2.34
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": -3.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 213.5,
+      "over": -108,
+      "under": -112
+     },
+     "moneyline": {
+      "away": -158,
+      "home": 134
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": -3.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 213.5,
+      "over": -114,
+      "under": -106
+     },
+     "moneyline": {
+      "away": -162,
+      "home": 136
+     }
+    }
+   }
+  },
+  {
+   "id": "chi-nyk",
+   "tip": "6:40 PM",
+   "away": {
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+   },
+   "home": {
+    "abbr": "NYK",
+    "name": "New York Knicks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 11.5,
+      "away": 1.93,
+      "home": 1.83
+     },
+     "total": {
+      "line": 234.5,
+      "over": 1.9,
+      "under": 1.86
+     },
+     "moneyline": {
+      "away": 5.56,
+      "home": 1.18
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 12.5,
+      "away": -112,
+      "home": -108
+     },
+     "total": {
+      "line": 234.5,
+      "over": -105,
+      "under": -115
+     },
+     "moneyline": {
+      "away": 450,
+      "home": -600
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 11.5,
+      "away": -105,
+      "home": -115
+     },
+     "total": {
+      "line": 233.5,
+      "over": -115,
+      "under": -105
+     },
+     "moneyline": {
+      "away": 443,
+      "home": -597
+     }
+    }
+   }
+  },
+  {
+   "id": "mil-bos",
+   "tip": "6:40 PM",
+   "away": {
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
+   },
+   "home": {
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 11.5,
+      "away": 1.85,
+      "home": 1.96
+     },
+     "total": {
+      "line": 223.5,
+      "over": 1.92,
+      "under": 1.89
+     },
+     "moneyline": {
+      "away": 5.25,
+      "home": 1.19
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 11.5,
+      "away": -114,
+      "home": -106
+     },
+     "total": {
+      "line": 223.5,
+      "over": -112,
+      "under": -108
+     },
+     "moneyline": {
+      "away": 380,
+      "home": -490
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 11.5,
+      "away": -114,
+      "home": -106
+     },
+     "total": {
+      "line": 223.5,
+      "over": -115,
+      "under": -106
+     },
+     "moneyline": {
+      "away": 424,
+      "home": -567
+     }
+    }
+   }
+  },
+  {
+   "id": "cle-okc",
+   "tip": "7:10 PM",
+   "away": {
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+   },
+   "home": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 1.5,
+      "away": 1.93,
+      "home": 1.83
+     },
+     "total": {
+      "line": 228.5,
+      "over": 1.9,
+      "under": 1.86
+     },
+     "moneyline": {
+      "away": 2.19,
+      "home": 1.7
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 2.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 227.5,
+      "over": -112,
+      "under": -108
+     },
+     "moneyline": {
+      "away": 116,
+      "home": -136
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 2.5,
+      "away": -115,
+      "home": -105
+     },
+     "total": {
+      "line": 228.5,
+      "over": -105,
+      "under": -115
+     },
+     "moneyline": {
+      "away": 114,
+      "home": -135
+     }
+    }
+   }
+  },
+  {
+   "id": "uta-nop",
+   "tip": "7:10 PM",
+   "away": {
+    "abbr": "UTA",
+    "name": "Utah Jazz",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
+   },
+   "home": {
+    "abbr": "NOP",
+    "name": "New Orleans Pelicans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 5.5,
+      "away": 1.86,
+      "home": 1.93
+     },
+     "total": {
+      "line": 235.5,
+      "over": 1.97,
+      "under": 1.83
+     },
+     "moneyline": {
+      "away": 2.74,
+      "home": 1.46
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 5.5,
+      "away": -115,
+      "home": -105
+     },
+     "total": {
+      "line": 235.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 172,
+      "home": -205
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 5.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 234.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 180,
+      "home": -217
+     }
+    }
+   }
+  },
+  {
+   "id": "ind-mem",
+   "tip": "7:10 PM",
+   "away": {
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+   },
+   "home": {
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 6.5,
+      "away": 1.83,
+      "home": 1.93
+     },
+     "total": {
+      "line": 230.5,
+      "over": 1.9,
+      "under": 1.86
+     },
+     "moneyline": {
+      "away": 2.98,
+      "home": 1.42
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 6.5,
+      "away": -114,
+      "home": -106
+     },
+     "total": {
+      "line": 230.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 210,
+      "home": -255
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 6.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 230.5,
+      "over": -105,
+      "under": -115
+     },
+     "moneyline": {
+      "away": 212,
+      "home": -258
+     }
+    }
+   }
+  },
+  {
+   "id": "min-hou",
+   "tip": "7:40 PM",
+   "away": {
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+   },
+   "home": {
+    "abbr": "HOU",
+    "name": "Houston Rockets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 8.5,
+      "away": 1.82,
+      "home": 1.93
+     },
+     "total": {
+      "line": 220.5,
+      "over": 1.9,
+      "under": 1.9
+     },
+     "moneyline": {
+      "away": 3.5,
+      "home": 1.33
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 8.5,
+      "away": -115,
+      "home": -105
+     },
+     "total": {
+      "line": 220.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 235,
+      "home": -290
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 8.5,
+      "away": -112,
+      "home": -108
+     },
+     "total": {
+      "line": 220.5,
+      "over": -107,
+      "under": -113
+     },
+     "moneyline": {
+      "away": 251,
+      "home": -310
+     }
+    }
+   }
+  },
+  {
+   "id": "por-phx",
+   "tip": "8:10 PM",
+   "away": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
+   },
+   "home": {
+    "abbr": "PHX",
+    "name": "Phoenix Suns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": -2.5,
+      "away": 1.81,
+      "home": 1.96
+     },
+     "total": {
+      "line": 228.5,
+      "over": 1.93,
+      "under": 1.83
+     },
+     "moneyline": {
+      "away": 1.65,
+      "home": 2.24
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": -3.5,
+      "away": -105,
+      "home": -115
+     },
+     "total": {
+      "line": 227.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": -144,
+      "home": 122
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": -3.5,
+      "away": -109,
+      "home": -111
+     },
+     "total": {
+      "line": 227.5,
+      "over": -112,
+      "under": -108
+     },
+     "moneyline": {
+      "away": -155,
+      "home": 130
+     }
+    }
+   }
+  },
+  {
+   "id": "tor-den",
+   "tip": "8:10 PM",
+   "away": {
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+   },
+   "home": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 4.5,
+      "away": 1.86,
+      "home": 1.9
+     },
+     "total": {
+      "line": 231.5,
+      "over": 1.93,
+      "under": 1.83
+     },
+     "moneyline": {
+      "away": 2.73,
+      "home": 1.52
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 4.5,
+      "away": -104,
+      "home": -118
+     },
+     "total": {
+      "line": 230.5,
+      "over": -115,
+      "under": -105
+     },
+     "moneyline": {
+      "away": 164,
+      "home": -198
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 4.5,
+      "away": -110,
+      "home": -110
+     },
+     "total": {
+      "line": 230.5,
+      "over": -112,
+      "under": -108
+     },
+     "moneyline": {
+      "away": 160,
+      "home": -192
+     }
+    }
+   }
+  },
+  {
+   "id": "dal-sas",
+   "tip": "8:40 PM",
+   "away": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+   },
+   "home": {
+    "abbr": "SAS",
+    "name": "San Antonio Spurs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": 11.5,
+      "away": 1.86,
+      "home": 1.93
+     },
+     "total": {
+      "line": 227.5,
+      "over": 1.83,
+      "under": 1.93
+     },
+     "moneyline": {
+      "away": 4.98,
+      "home": 1.2
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": 11.5,
+      "away": -108,
+      "home": -112
+     },
+     "total": {
+      "line": 227.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": 390,
+      "home": -510
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": 11.5,
+      "away": -112,
+      "home": -108
+     },
+     "total": {
+      "line": 227.5,
+      "over": -105,
+      "under": -115
+     },
+     "moneyline": {
+      "away": 411,
+      "home": -545
+     }
+    }
+   }
+  },
+  {
+   "id": "lal-sac",
+   "tip": "9:10 PM",
+   "away": {
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+   },
+   "home": {
+    "abbr": "SAC",
+    "name": "Sacramento Kings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": -11.5,
+      "away": 1.87,
+      "home": 1.9
+     },
+     "total": {
+      "line": 234.5,
+      "over": 1.9,
+      "under": 1.86
+     },
+     "moneyline": {
+      "away": 1.19,
+      "home": 5.25
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": -11.5,
+      "away": -106,
+      "home": -114
+     },
+     "total": {
+      "line": 234.5,
+      "over": -115,
+      "under": -105
+     },
+     "moneyline": {
+      "away": -490,
+      "home": 380
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": -11.5,
+      "away": -106,
+      "home": -114
+     },
+     "total": {
+      "line": 234.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": -574,
+      "home": 429
+     }
+    }
+   }
+  },
+  {
+   "id": "mia-lac",
+   "tip": "9:30 PM",
+   "away": {
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+   },
+   "home": {
+    "abbr": "LAC",
+    "name": "Los Angeles Clippers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+   },
+   "books": {
+    "underdog": {
+     "format": "decimal",
+     "spread": {
+      "line": -5.5,
+      "away": 1.93,
+      "home": 1.83
+     },
+     "total": {
+      "line": 232.5,
+      "over": 1.79,
+      "under": 1.97
+     },
+     "moneyline": {
+      "away": 1.46,
+      "home": 2.73
+     }
+    },
+    "fanduel": {
+     "format": "american",
+     "spread": {
+      "line": -4.5,
+      "away": -115,
+      "home": -105
+     },
+     "total": {
+      "line": 233.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": -194,
+      "home": 162
+     }
+    },
+    "draftkings": {
+     "format": "american",
+     "spread": {
+      "line": -5.5,
+      "away": -109,
+      "home": -111
+     },
+     "total": {
+      "line": 233.5,
+      "over": -110,
+      "under": -110
+     },
+     "moneyline": {
+      "away": -205,
+      "home": 171
+     }
+    }
+   }
+  }
+ ]
+}
